@@ -1,4 +1,4 @@
-SELECT SUM(Sales) AS Totla_sales FROM sales_data_;
+SELECT SUM(Sales) AS Total_sales FROM sales_data_;
 
 SELECT SUM(Profit) AS Total_profit FROM sales_data_;
 
