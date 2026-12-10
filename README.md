@@ -52,7 +52,7 @@ The dashboard includes:
 - Evaluated salesperson performance.
 - Studied customer payment preferences.
 
-## Project Wworkflow
+## Project Workflow
 Excel → Data Cleaning → CSV Export → MySQL Analysis → Tableau Dashboard → GitHub Documantation
 
 ## Files Included
